@@ -9,3 +9,4 @@ RNF | Requisito Não Funcional
 Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte
 GUI | Interface Gráfica de Usuário (Graphic User Interface)
 Entidades | Academias, escolas e outros lugares onde um professor dá aulas
+
