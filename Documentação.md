@@ -9,3 +9,6 @@
 ![Diagramas Caso de Classes drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Classes%20Expandido.png)
 
 
+## Diagramas de domínio
+
+![Diagramas Caso de Classes drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png)
