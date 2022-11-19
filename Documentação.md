@@ -11,7 +11,7 @@
 
 ## Diagramas de Domínio
 
-![image](https://user-images.githubusercontent.com/51217271/202869495-c706295f-1bb3-4e16-891d-84fb06f383c4.png)
+![image](https://raw.githubusercontent.com/Prof-Calebe/Sistema-de-Judocas/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png)
 
 ## Diagramas Entidade Relacionamento
 
