@@ -4,8 +4,6 @@ Projeto semestral da matéria de Simulação e Teste de Software, ministrada no 
 
 # Integrantes
  
-Antonio Muniz    22.119.001 - 0
-João Vitor Dias  22.119.006 - 9
 
 # [Documentação e Diagramas](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Documenta%C3%A7%C3%A3o)
 
