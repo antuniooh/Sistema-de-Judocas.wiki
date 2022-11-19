@@ -2,6 +2,10 @@
 
 ## Diagramas de caso de uso
 
-![Diagramas Caso de Uso drawio](https://user-images.githubusercontent.com/51217271/202868652-30381e70-ed86-43fb-b449-bd4e23c612cc.png)
+![Diagramas Caso de Uso drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 ## Diagrama de Classes
+
+![Diagramas Caso de Classes drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Classes%20Expandido.png)
+
+
