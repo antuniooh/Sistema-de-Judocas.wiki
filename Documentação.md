@@ -9,6 +9,15 @@
 ![Diagramas Caso de Classes drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Classes%20Expandido.png)
 
 
-## Diagramas de domínio
+## Diagramas de Domínio
 
-![Diagramas Caso de Classes drawio](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png)
+![image](https://user-images.githubusercontent.com/51217271/202869495-c706295f-1bb3-4e16-891d-84fb06f383c4.png)
+
+## Diagramas Entidade Relacionamento
+
+![image](https://user-images.githubusercontent.com/51217271/202869488-289bbca2-a23f-4e1e-81a2-f5b569f74118.png)
+
+
+## Diagramas de Colaboração
+
+![image](https://user-images.githubusercontent.com/51217271/202869497-405dfcf1-d1aa-4701-a9d5-c130997bf159.png)
