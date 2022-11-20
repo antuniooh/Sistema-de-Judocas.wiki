@@ -17,7 +17,7 @@ Assegurar que o sistema esteja cadastrando o aluno:
 * Preencher o campo "RG" = 11.057.010-1
 * Preencher o campo "Órgão Emissor" = SSP
 * Preencher o campo "E-mail" = calebe@hotmail.com
-* Preencher o campo "Data de nascimento" = 23/07/2001
+* Preencher o campo "Data de nascimento" = Jul 23, 2001
 * Preencher o campo "Telefone 1" = (11) 4002-8922
 * Preencher o campo "Telefone 2" = (11) 4089-2222
 * Selecionar a opção "Confirmar cadastro"
@@ -32,17 +32,14 @@ O teste foi concluído e obteve exito
 #### - Cenário 02
 Assegurar que o sistema esteja retornando erro quando há campos vazios:
 
-* Preencher o campo "Registro CBJ" = 1123
-* Preencher o campo "Nome" = Carlos Araújo
-* Preencher o campo "CPF" = 42040.500-70
-* Preencher o campo "RG" = 50057.060-7
-* Preencher o campo "Órgão Emissor" = SSP
-* Preencher o campo "E-mail" = 123carlos.araujo@hotmail
-* Preencher o campo "Data de nascimento" = 05/03/1986
-* Preencher o campo "Telefone 1" = (94) 2576-4833
-* Preencher o campo "Telefone 2" = (79) 2717-5668
+* Não preencher nenhum campo
 * Selecionar a opção "Confirmar cadastro"
 
 Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
+
+##### Resultados
+O teste foi concluído e obteve erro, o sistema não informou que os dados eram inválidos
+
+![image](https://user-images.githubusercontent.com/51217271/202880209-ac55d464-cd1c-4d47-8a86-43b126be1174.png)
 
 
