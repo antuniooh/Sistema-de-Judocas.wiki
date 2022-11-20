@@ -16,6 +16,8 @@ Cenário 02 | Fluxo principal | Fluxo alternativo
 
 #### Tabela de Decisão
 
+
+
 Tabela de Decisão
 --
 Cenário | 01 | 02 | 03
@@ -29,6 +31,7 @@ Data de nascimento | Válido | Válido | Válido
 Telefone 1 | Válido | Válido | Válido
 Telefone 2 | Válido | Válido | Válido
 Pós-condição | CadastradoEmite carteira de filiado. | Erro: dados inválidosSolicita que os dados inválidos sejam corrigidos. | Erro: dados obrigatórios faltantesSolicita que os dados obrigatórios sejam preenchidos.
+
 
 
 #### - Cenário 01
