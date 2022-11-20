@@ -1,47 +1,5 @@
 ﻿Sistema para Federação Piauiense de Judô	Versão:  1.0
 
-Formulário de Casos de Uso	Data: 05/12/2009
-
-Sistema para Federação Piauiense de Judô**
-
-**Formulário de Casos de Uso**
-
-**Preparado por Aécio Santos e Wandreson Araújo****
-
-**Preparado para Federação Piauiense de Judô****
-
-**Versão 1.0****
-
-**Data: 05/12/2009****
-
-
-
-**Histórico de Revisões**
-
-|***Data***|***Versão***|***Autor***|***Descrição***|
-| :- | :- | :- | :- |
-|||||
-|||||
-|||||
-|||||
-
-**Revisões do Documento**
-
-|***Data***|***Versão***|***Nome do Revisor***|***Informações para Contato***|
-| :- | :- | :- | :- |
-|||||
-|||||
-|||||
-|||||
-
-**Aprovação do Documento**
-
-|***Data***|***Versão***|***Nome***|***Informações para Contato***|
-| :- | :- | :- | :- |
-|||||
-|||||
-|||||
-|||||
 
 **Formulário de Casos de Uso**
 
