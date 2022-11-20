@@ -428,3 +428,67 @@ Verificar se foi retornada uma lista vazia
 O teste foi concluído e obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202928877-efd3470d-5ab8-4089-994e-b3d90ff98adf.png)
+
+### Caso de Uso: H13 - Emitir relatórios
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja emitindo o relatório de alunos:
+
+* Realizar inserções de alguns alunos no sistemas
+* Selecionar a opção de "Emitir Relatórios de Alunos"
+
+Verificar se foi retornada um relatório de alunos.
+
+##### Resultados
+O teste foi concluído e não obteve exito, pois o sistema não retornou nada
+
+![image](https://user-images.githubusercontent.com/51217271/202929043-6e45e5a1-cdfc-4e8b-b402-71b6c538a585.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema esteja emitindo o relatório de professores:
+
+* Realizar inserções de alguns alunos no sistemas
+* Selecionar a opção de "Emitir Relatórios de Professores"
+
+Verificar se foi retornada um relatório de professores.
+
+##### Resultados
+O teste foi concluído e não obteve exito, pois o sistema não retornou nada
+
+![image](https://user-images.githubusercontent.com/51217271/202929043-6e45e5a1-cdfc-4e8b-b402-71b6c538a585.png)
+
+#### - Cenário 03
+
+Assegurar que o sistema esteja emitindo o relatório de entidades:
+
+* Realizar inserções de alguns alunos no sistemas
+* Selecionar a opção de "Emitir Relatórios de Entidades"
+
+Verificar se foi retornada um relatório de entidades.
+
+##### Resultados
+O teste foi concluído e não obteve exito, pois o sistema não retornou nada
+
+![image](https://user-images.githubusercontent.com/51217271/202929043-6e45e5a1-cdfc-4e8b-b402-71b6c538a585.png)
+
+### Caso de Uso: H15 - Emitir relatório de aniversariantes do mês
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja emitindo o relatório de aniversariantes:
+
+* Realizar inserções de alguns alunos no sistemas
+* Selecionar a opção de "Emitir Relatórios de Aniversariantes do Mês"
+
+Verificar se foi retornada um relatório de aniversariantes.
+
+##### Resultados
+O teste foi concluído e não obteve exito, pois o sistema não retornou nada
+
+![image](https://user-images.githubusercontent.com/51217271/202929043-6e45e5a1-cdfc-4e8b-b402-71b6c538a585.png)
