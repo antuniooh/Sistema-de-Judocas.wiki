@@ -1,11 +1,35 @@
-﻿Sistema para Federação Piauiense de Judô	Versão:  1.0
-
-
 **Formulário de Casos de Uso**
+
+Especificação dos testes referentes aos casos de uso
+
 
 ### Caso de Uso: E1 - Adicionar Aluno
 
 ### - Roteiro de Testes
+
+#### Tabela de Cenários
+
+Cenários | Sequência de Fluxos
+-- | --
+Cenário 01 | Fluxo principal |  
+Cenário 02 | Fluxo principal | Fluxo alternativo
+
+#### Tabela de Decisão
+
+Tabela de Decisão
+--
+Cenário | 01 | 02 | 03
+Registro Cbj | Válido | Válido | Não preenchido
+Nome | Válido | Válido | Válido
+CPF | Válido | Inválido | Não preenchido
+RG | Válido | Inválido | Válido
+Órgão Emissor | Válido | Válido | Válido
+E-mail | Válido | Inválido | Válido
+Data de nascimento | Válido | Válido | Válido
+Telefone 1 | Válido | Válido | Válido
+Telefone 2 | Válido | Válido | Válido
+Pós-condição | CadastradoEmite carteira de filiado. | Erro: dados inválidosSolicita que os dados inválidos sejam corrigidos. | Erro: dados obrigatórios faltantesSolicita que os dados obrigatórios sejam preenchidos.
+
 
 #### - Cenário 01
 
@@ -41,7 +65,6 @@ Verificar se foi retornada uma mensagem informando que dados é necessário corr
 O teste foi concluído e não obteve exito, o sistema não informou que os dados eram inválidos
 
 ![image](https://user-images.githubusercontent.com/51217271/202880209-ac55d464-cd1c-4d47-8a86-43b126be1174.png)
-
 
 
 ### Caso de Uso: E2 - Buscar Aluno
