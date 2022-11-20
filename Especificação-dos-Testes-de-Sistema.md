@@ -1,6 +1,6 @@
 **Formulário de Casos de Uso**
 
-Especificação dos testes referentes aos casos de uso
+Especificação dos testes referentes ao sistema
 
 
 ### Caso de Uso: E1 - Adicionar Aluno
@@ -42,8 +42,50 @@ O teste foi concluído e não obteve exito, o sistema não informou que os dados
 
 ![image](https://user-images.githubusercontent.com/51217271/202880209-ac55d464-cd1c-4d47-8a86-43b126be1174.png)
 
+### Caso de Uso: E2 - Atualizar Aluno
 
-### Caso de Uso: E2 - Buscar Aluno
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja atualizando o registro do aluno corretamente:
+
+* Preencher o campo "Registro FPIJ" = 1
+* Selecionar a opção de "Buscar"
+* Selecionar o aluno retornado
+* Alterar o campo nome para "Antonio Jr II"
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo aluno e confirmar se o novo nome aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880550-849f6f17-fbd9-474b-bbb8-c0b1404c405a.png)
+![image](https://user-images.githubusercontent.com/51217271/202880564-19701f76-0c15-4489-98ea-fc71481a3db6.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema não esteja atualizando o registro do aluno caso dados inválidos sejam inseridos:
+
+* Preencher o campo "Registro FPIJ" = 1
+* Selecionar a opção de "Buscar"
+* Selecionar o aluno retornado
+* Alterar todos os campos para vazio
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo aluno e confirmar se a atualização aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados inseridos eram invalidos e a atualização não foi feita.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880659-e1513baa-e192-4c08-ba42-18c56922f131.png)
+![image](https://user-images.githubusercontent.com/51217271/202880667-c59ee02a-3c85-4f14-bead-285966a2c09f.png)
+
+
+### Caso de Uso: E4 - Buscar Aluno
 
 ### - Roteiro de Testes
 
@@ -104,48 +146,43 @@ O teste foi concluído e obteve exito
 ![image](https://user-images.githubusercontent.com/51217271/202880393-b7e49169-8cdc-47ec-8fd1-e6108ee8b5b8.png)
 
 
-### Caso de Uso: E3 - Atualizar Aluno
+### Caso de Uso: E5 - Adicionar Professor
 
 ### - Roteiro de Testes
 
 #### - Cenário 01
 
-Assegurar que o sistema esteja atualizando o registro do aluno corretamente:
+Assegurar que o sistema esteja cadastrando o professor:
 
-* Preencher o campo "Registro FPIJ" = 1
-* Selecionar a opção de "Buscar"
-* Selecionar o aluno retornado
-* Alterar o campo nome para "Antonio Jr II"
-* Selecionar a opção de "Atualizar"
-* Realizar a busca pelo aluno e confirmar se o novo nome aparece no sistema
+* Confirmar que o professor não é aluno
+* Preencher o campo "Registro CBJ" = 1111
+* Preencher o campo "Nome" = Antonio Sensei
+* Preencher o campo "CPF" = 111.110.500-71
+* Preencher o campo "RG" = 11.057.010-1
+* Preencher o campo "Órgão Emissor" = SSP
+* Preencher o campo "E-mail" = calebe@hotmail.com
+* Preencher o campo "Data de nascimento" = Jul 23, 2001
+* Preencher o campo "Telefone 1" = (11) 4002-8922
+* Preencher o campo "Telefone 2" = (11) 4089-2222
+* Selecionar a opção "Confirmar cadastro"
 
-Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
+Verificar se foi retornada a mensagem de confirmação de cadastro do professor e o seu número de filiado foi fornecido.
 
 ##### Resultados
 O teste foi concluído e obteve exito
 
-![image](https://user-images.githubusercontent.com/51217271/202880550-849f6f17-fbd9-474b-bbb8-c0b1404c405a.png)
-![image](https://user-images.githubusercontent.com/51217271/202880564-19701f76-0c15-4489-98ea-fc71481a3db6.png)
+![image](https://user-images.githubusercontent.com/51217271/202927291-e3e57b55-5517-43ff-bcf4-50bbaf1157ec.png)
 
 #### - Cenário 02
+Assegurar que o sistema esteja retornando erro quando há campos vazios:
 
-Assegurar que o sistema não esteja atualizando o registro do aluno caso dados inválidos sejam inseridos:
+* Confirmar que o professor não é aluno
+* Não preencher nenhum campo
+* Selecionar a opção "Confirmar cadastro"
 
-* Preencher o campo "Registro FPIJ" = 1
-* Selecionar a opção de "Buscar"
-* Selecionar o aluno retornado
-* Alterar todos os campos para vazio
-* Selecionar a opção de "Atualizar"
-* Realizar a busca pelo aluno e confirmar se a atualização aparece no sistema
-
-Verificar se foi retornada uma mensagem informando que os dados inseridos eram invalidos e a atualização não foi feita.
+Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
 
 ##### Resultados
-O teste foi concluído e não obteve exito
+O teste foi concluído e não obteve exito, o sistema não informou que os dados eram inválidos
 
-![image](https://user-images.githubusercontent.com/51217271/202880659-e1513baa-e192-4c08-ba42-18c56922f131.png)
-![image](https://user-images.githubusercontent.com/51217271/202880667-c59ee02a-3c85-4f14-bead-285966a2c09f.png)
-
-
-
-
+![image](https://user-images.githubusercontent.com/51217271/202927304-5a4976bc-13ac-44f2-a8d1-59a92e31ecfe.png)
