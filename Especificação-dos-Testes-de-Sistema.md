@@ -186,3 +186,16 @@ Verificar se foi retornada uma mensagem informando que dados é necessário corr
 O teste foi concluído e não obteve exito, o sistema não informou que os dados eram inválidos
 
 ![image](https://user-images.githubusercontent.com/51217271/202927304-5a4976bc-13ac-44f2-a8d1-59a92e31ecfe.png)
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja não esteja cadastrando o professor que já foi aluno:
+
+* Confirmar que o professor é aluno
+
+Verificar se foi retornada a lista de cadastro de professores e seus números de filiado foram fornecidos.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202927452-9678b9e6-da5b-4de3-86f7-ff859f4f48e3.png)
