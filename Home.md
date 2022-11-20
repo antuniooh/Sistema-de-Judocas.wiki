@@ -5,8 +5,12 @@ Projeto semestral da matéria de Simulação e Teste de Software, ministrada no 
 # Integrantes
  
 
-# [Documentação e Diagramas](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Documenta%C3%A7%C3%A3o)
+Sumário
+* [Documentação e Diagramas](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Documenta%C3%A7%C3%A3o)
 
-# [Especificação de Requisitos](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
+* [Especificação de Requisitos](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
 
-# [Especificação dos Casos de Uso](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
+* [Especificação dos Casos de Uso](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
+
+
+
