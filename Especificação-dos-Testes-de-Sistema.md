@@ -1,4 +1,4 @@
-**Formulário de Casos de Uso**
+**Testes de Sistema realizados**
 
 Especificação dos testes referentes ao sistema
 
@@ -300,3 +300,85 @@ Verificar se foi retornada uma lista vazia
 O teste foi concluído e obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202928065-c07d1779-66c7-4d0f-b550-f0fcf0a2843c.png)
+
+### Caso de Uso: E9 - Adicionar Entidade
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja cadastrando o professor:
+
+* Confirmar que o professor não é aluno
+* Preencher o campo "Entidade" = Calebe school
+* Preencher o campo "CNPJ" = 111.110.500-71
+* Preencher o campo "Telefone 1" = (11) 4002-8922
+* Preencher o campo "Telefone 2" = (11) 4089-2222
+* Preencher o campo "Rua" = Calebe Street
+* Preencher o campo "Numero" = 8
+* Preencher o campo "Bairro" = Bairro
+* Preencher o campo "Cidade" = SBC
+* Preencher o campo "Estado" = SP
+* Preencher o campo "CEP" = 09841-100
+
+* Selecionar a opção "Confirmar cadastro"
+
+Verificar se foi retornada a mensagem de confirmação de cadastro da entidade .
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928419-8f896985-5f12-487d-bd4f-bfc9178be126.png)
+
+#### - Cenário 02
+Assegurar que o sistema esteja retornando erro quando há campos vazios:
+
+* Não preencher nenhum campo
+* Selecionar a opção "Confirmar cadastro"
+
+Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
+
+##### Resultados
+O teste foi concluído e não obteve exito, o sistema não informou que os dados eram inválidos
+
+![image](https://user-images.githubusercontent.com/51217271/202928457-c84c2e23-0cfd-4c55-8aab-19b41fd82f92.png)
+
+### Caso de Uso: E10 - Atualizar Entidade
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja atualizando o registro da entidade corretamente:
+
+* Preencher o campo "Nome" = Calebe school
+* Selecionar a opção de "Buscar"
+* Selecionar a entidade retornada
+* Alterar o campo entidade para "Calebe escolinha"
+* Selecionar a opção de "Atualizar"
+* Realizar a busca peloa entidade e confirmar se o novo nome aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928526-97390d0f-8f75-4f64-98d2-b9eafb40d748.png)
+![image](https://user-images.githubusercontent.com/51217271/202928547-07ccd46e-0743-4369-b3ed-a795e5984eca.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema não esteja atualizando o registro da entidade caso dados inválidos sejam inseridos:
+
+* Selecionar uma entidade da lista
+* Alterar todos os campos para vazio
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pela entidade e confirmar se a atualização aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados inseridos eram invalidos e a atualização não foi feita.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928582-93469c41-d538-4bd4-bce7-f89ba3c8444c.png)
+![image](https://user-images.githubusercontent.com/51217271/202928593-b392e890-33b0-435f-b2df-7f76c5a0a154.png)
