@@ -5,7 +5,9 @@ Projeto semestral da matéria de Simulação e Teste de Software, ministrada no 
 # Integrantes
  
 
-Sumário
+# Sumário
+A wiki do projeto do Sistema Judocas está dividida nas seguintes seções:
+
 * [Documentação e Diagramas](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Documenta%C3%A7%C3%A3o)
 
 * [Especificação de Requisitos](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
