@@ -382,3 +382,49 @@ O teste foi concluído e não obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202928582-93469c41-d538-4bd4-bce7-f89ba3c8444c.png)
 ![image](https://user-images.githubusercontent.com/51217271/202928593-b392e890-33b0-435f-b2df-7f76c5a0a154.png)
+
+### Caso de Uso: E12 - Buscar Entidade
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja retornando as entidades cadastrados:
+
+* Realizar inserções de algumas entidades no sistema
+* Selecionar a opção de "Buscar" sem quaisquer filtros
+
+Verificar se foi retornada uma lista informando todos as entidades.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928802-830263de-ff79-44ce-bd58-0313fb1de738.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema esteja retornando as entidades cadastradas utilizando o filtro de nome:
+
+* Preencher o campo "Nome" = "Antonio Aulas"
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista com entidades de nome "Antonio Aulas".
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928840-dfd554b2-caa5-48ed-9093-9eae34b61fbe.png)
+
+#### - Cenário 03
+
+Assegurar que o sistema esteja retornando uma lista de entidades vazia quando não há cadastros feitos:
+
+* Preencher o campo "Nome" = Jao lindo 00
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista vazia
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928877-efd3470d-5ab8-4089-994e-b3d90ff98adf.png)
