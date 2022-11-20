@@ -104,3 +104,29 @@ O teste foi concluído e obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202880393-b7e49169-8cdc-47ec-8fd1-e6108ee8b5b8.png)
 
+
+### Caso de Uso: E3 - Atualizar Aluno
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja atualizando o registro do aluno corretamente:
+
+* Preencher o campo "Registro FPIJ" = 1
+* Selecionar a opção de "Buscar"
+* Selecionar o aluno retornado
+* Alterar o campo nome para "Antonio Jr II"
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo aluno e confirmar se o novo nome aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880550-849f6f17-fbd9-474b-bbb8-c0b1404c405a.png)
+![image](https://user-images.githubusercontent.com/51217271/202880564-19701f76-0c15-4489-98ea-fc71481a3db6.png)
+
+
+
