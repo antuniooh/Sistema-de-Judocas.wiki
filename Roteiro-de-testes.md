@@ -38,8 +38,69 @@ Assegurar que o sistema esteja retornando erro quando há campos vazios:
 Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
 
 ##### Resultados
-O teste foi concluído e obteve erro, o sistema não informou que os dados eram inválidos
+O teste foi concluído e não obteve exito, o sistema não informou que os dados eram inválidos
 
 ![image](https://user-images.githubusercontent.com/51217271/202880209-ac55d464-cd1c-4d47-8a86-43b126be1174.png)
 
+
+
+### Caso de Uso: E2 - Buscar Aluno
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja retornando os alunos cadastrados:
+
+* Realizar inserções de alguns alunos no sistemas
+* Selecionar a opção de "Buscar" sem quaisquer filtros
+
+Verificar se foi retornada uma lista informando todos os alunos.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880321-407d0dbe-6429-4cc6-b6dc-096dfb1f1ddf.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema esteja retornando os alunos cadastrados utilizando o filtro de nome:
+
+* Preencher o campo "Nome" = "Antonio"
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista com alunos de nome "Antonio".
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880345-feab7c7a-f7d3-4626-a0c3-1864bbd2c256.png)
+
+#### - Cenário 03
+
+Assegurar que o sistema esteja retornando os alunos cadastrados utilizando o filtro de Registro FPIJ:
+
+* Preencher o campo "Registro FPIJ" = 1
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista com um unico aluno de registro FPIJ 1.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880366-63a93999-5718-4f0d-b020-de4803e83dd5.png)
+
+#### - Cenário 04
+
+Assegurar que o sistema esteja retornando uma lista de alunos vazia quando não há cadastros feitos:
+
+* Preencher o campo "Registro FPIJ" = 10000
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista vazia
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880393-b7e49169-8cdc-47ec-8fd1-e6108ee8b5b8.png)
 
