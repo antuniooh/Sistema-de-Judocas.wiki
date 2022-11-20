@@ -240,3 +240,63 @@ O teste foi concluído e não obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202927624-c6e1e229-cb60-4602-9db8-ca47535b949e.png)
 ![image](https://user-images.githubusercontent.com/51217271/202927642-e23aa848-c247-4a54-b046-e1a0aa23452a.png)
+
+### Caso de Uso: E8 - Buscar Professor
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja retornando os professores cadastrados:
+
+* Realizar inserções de alguns professores no sistema
+* Selecionar a opção de "Buscar" sem quaisquer filtros
+
+Verificar se foi retornada uma lista informando todos os professores.
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202927974-b448389a-b216-40ec-b5b0-f7ca167f9b34.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema esteja retornando os professores cadastrados utilizando o filtro de nome:
+
+* Preencher o campo "Nome" = "Antonio Sensei"
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista com professores de nome "Antonio Sensei".
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928004-90b73759-d4df-416d-a296-11b27008c6e7.png)
+
+#### - Cenário 03
+
+Assegurar que o sistema esteja retornando os professores cadastrados utilizando o filtro de Registro FPIJ:
+
+* Preencher o campo "Registro FPIJ" = 8
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista com um unico professor de registro FPIJ 8.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928024-cacc1f25-cb2e-4205-a8f5-218ea8e374df.png)
+
+#### - Cenário 04
+
+Assegurar que o sistema esteja retornando uma lista de professores vazia quando não há cadastros feitos:
+
+* Preencher o campo "Registro FPIJ" = 10000
+* Selecionar a opção de "Buscar"
+
+Verificar se foi retornada uma lista vazia
+
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202928065-c07d1779-66c7-4d0f-b550-f0fcf0a2843c.png)
