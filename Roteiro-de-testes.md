@@ -23,6 +23,11 @@ Assegurar que o sistema esteja cadastrando o aluno:
 * Selecionar a opção "Confirmar cadastro"
 Verificar se foi retornada a mensagem de confirmação de cadastro do aluno e o seu número de filiado foi fornecido.
 
+##### Resultados
+O teste foi concluído e obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202879980-e5d902e0-11e4-487a-8017-600a69f6d6e0.png)
+
 
 #### - Cenário 02
 Assegurar que o sistema esteja retornando erro quando há campos vazios:
@@ -40,11 +45,4 @@ Assegurar que o sistema esteja retornando erro quando há campos vazios:
 
 Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
 
-##### Resultados
 
-
-| Cenários         | Resultado                                                                                                                                             |   | Evidência
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| 001           | Sucesso                                                                                                                               |  ![image](https://user-images.githubusercontent.com/51217271/202879951-40c9532d-e7bb-4ea7-8fcd-b211f5bbd8b7.png)|
-| 002            | Primário: Secretário Secundário:Aluno, Professor                                                                                                                 |   |
-| 003          | Alta                                                                                                                                                             |   |
