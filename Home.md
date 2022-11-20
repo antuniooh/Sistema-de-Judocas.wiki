@@ -12,5 +12,7 @@ Sumário
 
 * [Especificação dos Casos de Uso](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
 
+* [Especificação dos Testes](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Testes) 
+
 
 
