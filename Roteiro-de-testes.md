@@ -16,7 +16,7 @@ Assegurar que o sistema esteja cadastrando o aluno:
 * Preencher o campo "CPF" = 111.110.500-71
 * Preencher o campo "RG" = 11.057.010-1
 * Preencher o campo "Órgão Emissor" = SSP
-* Preencher o campo "E-mail" = [calebe@hotmail.com]
+* Preencher o campo "E-mail" = calebe@hotmail.com
 * Preencher o campo "Data de nascimento" = 23/07/2001
 * Preencher o campo "Telefone 1" = (11) 4002-8922
 * Preencher o campo "Telefone 2" = (11) 4089-2222
@@ -39,4 +39,12 @@ Assegurar que o sistema esteja retornando erro quando há campos vazios:
 * Selecionar a opção "Confirmar cadastro"
 
 Verificar se foi retornada uma mensagem informando que dados é necessário corrigir os dados.
+
+##### Resultados
+
+| Cenários            | Resultado                                                                                                                                                              |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 001         | Sucesso                                                                                                                                                             |
+| 002:        | Sucesso                                                                                                                                        |
+| 003         | Sucesso                                                                                                                       |
 
