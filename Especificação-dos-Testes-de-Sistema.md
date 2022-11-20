@@ -187,7 +187,7 @@ O teste foi concluído e não obteve exito, o sistema não informou que os dados
 
 ![image](https://user-images.githubusercontent.com/51217271/202927304-5a4976bc-13ac-44f2-a8d1-59a92e31ecfe.png)
 
-#### - Cenário 01
+#### - Cenário 03
 
 Assegurar que o sistema esteja não esteja cadastrando o professor que já foi aluno:
 
@@ -199,3 +199,44 @@ Verificar se foi retornada a lista de cadastro de professores e seus números de
 O teste foi concluído e obteve exito
 
 ![image](https://user-images.githubusercontent.com/51217271/202927452-9678b9e6-da5b-4de3-86f7-ff859f4f48e3.png)
+
+### Caso de Uso: E6 - Atualizar Professor
+
+### - Roteiro de Testes
+
+#### - Cenário 01
+
+Assegurar que o sistema esteja atualizando o registro do professor corretamente:
+
+* Preencher o campo "Registro FPIJ" = 8
+* Selecionar a opção de "Buscar"
+* Selecionar o professor retornado
+* Alterar o campo nome para "Antonio Jr II"
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo aluno e confirmar se o novo nome aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+
+![image](https://user-images.githubusercontent.com/51217271/202927533-5f0ba94c-c556-4a69-88df-be123b31ddb7.png)
+![image](https://user-images.githubusercontent.com/51217271/202927547-e03fa4c4-1c02-4330-a83e-16d788a8982d.png)
+
+#### - Cenário 02
+
+Assegurar que o sistema não esteja atualizando o registro do professor caso dados inválidos sejam inseridos:
+
+* Selecionar um professor da lista
+* Alterar todos os campos para vazio
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo professor e confirmar se a atualização aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados inseridos eram invalidos e a atualização não foi feita.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202927624-c6e1e229-cb60-4602-9db8-ca47535b949e.png)
+![image](https://user-images.githubusercontent.com/51217271/202927642-e23aa848-c247-4a54-b046-e1a0aa23452a.png)
