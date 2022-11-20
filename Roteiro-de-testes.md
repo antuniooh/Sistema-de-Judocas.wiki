@@ -128,5 +128,25 @@ O teste foi concluído e obteve exito
 ![image](https://user-images.githubusercontent.com/51217271/202880550-849f6f17-fbd9-474b-bbb8-c0b1404c405a.png)
 ![image](https://user-images.githubusercontent.com/51217271/202880564-19701f76-0c15-4489-98ea-fc71481a3db6.png)
 
+#### - Cenário 02
+
+Assegurar que o sistema não esteja atualizando o registro do aluno caso dados inválidos sejam inseridos:
+
+* Preencher o campo "Registro FPIJ" = 1
+* Selecionar a opção de "Buscar"
+* Selecionar o aluno retornado
+* Alterar todos os campos para vazio
+* Selecionar a opção de "Atualizar"
+* Realizar a busca pelo aluno e confirmar se a atualização aparece no sistema
+
+Verificar se foi retornada uma mensagem informando que os dados inseridos eram invalidos e a atualização não foi feita.
+
+##### Resultados
+O teste foi concluído e não obteve exito
+
+![image](https://user-images.githubusercontent.com/51217271/202880659-e1513baa-e192-4c08-ba42-18c56922f131.png)
+![image](https://user-images.githubusercontent.com/51217271/202880667-c59ee02a-3c85-4f14-bead-285966a2c09f.png)
+
+
 
 
