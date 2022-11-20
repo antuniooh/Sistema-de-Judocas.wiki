@@ -7,19 +7,6 @@ Especificação dos testes referentes aos casos de uso
 
 ### - Roteiro de Testes
 
-#### Tabela de Cenários
-
-Cenários | Sequência de Fluxos
--- | --
-Cenário 01 | Fluxo principal |  
-Cenário 02 | Fluxo principal | Fluxo alternativo |
-
-#### Tabela de Decisão
-
-
-
-
-
 #### - Cenário 01
 
 Assegurar que o sistema esteja cadastrando o aluno:
