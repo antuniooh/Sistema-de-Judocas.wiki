@@ -12,25 +12,11 @@ Especificação dos testes referentes aos casos de uso
 Cenários | Sequência de Fluxos
 -- | --
 Cenário 01 | Fluxo principal |  
-Cenário 02 | Fluxo principal | Fluxo alternativo
+Cenário 02 | Fluxo principal | Fluxo alternativo |
 
 #### Tabela de Decisão
 
 
-
-Tabela de Decisão
---
-Cenário | 01 | 02 | 03
-Registro Cbj | Válido | Válido | Não preenchido
-Nome | Válido | Válido | Válido
-CPF | Válido | Inválido | Não preenchido
-RG | Válido | Inválido | Válido
-Órgão Emissor | Válido | Válido | Válido
-E-mail | Válido | Inválido | Válido
-Data de nascimento | Válido | Válido | Válido
-Telefone 1 | Válido | Válido | Válido
-Telefone 2 | Válido | Válido | Válido
-Pós-condição | CadastradoEmite carteira de filiado. | Erro: dados inválidosSolicita que os dados inválidos sejam corrigidos. | Erro: dados obrigatórios faltantesSolicita que os dados obrigatórios sejam preenchidos.
 
 
 
