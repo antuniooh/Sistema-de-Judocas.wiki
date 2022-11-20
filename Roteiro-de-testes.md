@@ -42,11 +42,9 @@ Verificar se foi retornada uma mensagem informando que dados é necessário corr
 
 ##### Resultados
 
-| Cenários            | Resultado                                                                                                                                                              |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 001         | Sucesso
-![image](https://user-images.githubusercontent.com/51217271/202879927-41a1e711-2587-4e70-8e46-d19df4ca42d6.png)
-                                                                                                                                                             |
-| 002:        | Sucesso                                                                                                                                        |
-| 003         | Sucesso                                                                                                                       |
 
+| Cenários         | Resultado                                                                                                                                             |   | Evidência
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| 001           | Sucesso                                                                                                                               |  ![image](https://user-images.githubusercontent.com/51217271/202879951-40c9532d-e7bb-4ea7-8fcd-b211f5bbd8b7.png)|
+| 002            | Primário: Secretário Secundário:Aluno, Professor                                                                                                                 |   |
+| 003          | Alta                                                                                                                                                             |   |
