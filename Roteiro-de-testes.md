@@ -3,18 +3,56 @@
 
 **Formulário de Casos de Uso**
 
-|Caso de Uso|<h1>**E1 - Adicionar Aluno**</h1>|
-| :- | :- |
-|Descrição|Registra dados do aluno no sistema|
-|<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário:Aluno, Professor</p>|
-|Prioridade|Alta|
-|Risco|Baixo|
-|Pre-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.</p><p>2. A taxa de filiação já foi paga;</p>|
-|Trigger|O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação;|
-|Fluxo de Eventos|<p>1. O Aluno ou Professor solicita filiação de um aluno;</p><p>2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;</p><p>3. O Sistema exibe a tela de cadastro de alunos;</p><p>4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado;</p><p>5. O Secretário insere os dados do Aluno no sistema;</p><p>6. O Secretário seleciona a opção “Confirmar Cadastro”;</p><p>7. O Sistema confirma a filiação do Aluno e fornece o número de filiado;</p>|
-|Fluxo Alternativo|<p>6.a Dados inválidos foram fornecidos</p><p>6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos;</p><p>6.a.2 Retorna para o passo 3.</p><p>6.b Dados obrigatórios não foram fornecidos</p><p>6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;</p><p>6.b.2 Retorna para o passo 3.</p>|
-|Pós-condições|1. O Sistema emitir carteira de filiado|
-|Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
+### Caso de Uso: E1 - Adicionar Aluno**
+1.1.3 - Roteiro de Teste
+1.1.3.1 - Cenário 01
+Assegurar que o sistema esteja iniciado na tela principal.
+Selecionar a opção "Cadastrar Aluno"
+Após exibir a tela de cadastro de aluno:
+Verificar se os campos estão vazios
+Preencher o campo "Registro CBJ" = 1123
+Preencher o campo "Nome" = Carlos Araújo
+Preencher o campo "CPF" = 421.400.500-70
+Preencher o campo "RG" = 50.057.060-7
+Preencher o campo "Órgão Emissor" = SSP
+Preencher o campo "E-mail" = [carlos.araujo@hotmail.com](mailto:carlos.araujo@hotmail.com)
+Preencher o campo "Data de nascimento" = 05/03/1986
+Preencher o campo "Telefone 1" = (94) 2576-4833
+Preencher o campo "Telefone 2" = (79) 2717-5668
+Selecionar a opção "Confirmar cadastro"
+Verificar se foi retornada uma mensagem confirmando a filiação do aluno e fornecendo o seu número de filiado.
+1.1.3.2 - Cenário 02
+Assegurar que o sistema esteja iniciado na tela principal.
+Selecionar a opção "Cadastrar Aluno"
+Após exibir a tela de cadastro de aluno:
+Verificar se os campos estão vazios
+Preencher o campo "Registro CBJ" = 1123
+Preencher o campo "Nome" = Carlos Araújo
+Preencher o campo "CPF" = 42040.500-70
+Preencher o campo "RG" = 50057.060-7
+Preencher o campo "Órgão Emissor" = SSP
+Preencher o campo "E-mail" = 123carlos.araujo@hotmail
+Preencher o campo "Data de nascimento" = 05/03/1986
+Preencher o campo "Telefone 1" = (94) 2576-4833
+Preencher o campo "Telefone 2" = (79) 2717-5668
+Selecionar a opção "Confirmar cadastro"
+Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+1.1.3.3 - Cenário 03
+Assegurar que o sistema esteja iniciado na tela principal.
+Selecionar a opção "Cadastrar Aluno"
+Após exibir a tela de cadastro de aluno:
+Verificar se os campos estão vazios
+Manter vazio o campo "Registro CBJ" = ""
+Preencher o campo "Nome" = Carlos Araújo
+Manter vazio o campo "CPF" = ""
+Preencher o campo "RG" = 50057.060-7
+Preencher o campo "Órgão Emissor" = SSP
+Preencher o campo "E-mail" = 123carlos.araujo@hotmail
+Preencher o campo "Data de nascimento" = 05/03/1986
+Preencher o campo "Telefone 1" = (94) 2576-4833
+Preencher o campo "Telefone 2" = (79) 2717-5668
+Selecionar a opção "Confirmar cadastro"
+Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 
 
