@@ -909,6 +909,23 @@
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi confirmado o cadastro da Entidade.
 
+<h3>Valores</h3>
+        <table>
+            <tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>Calebe School</td>
+                <td>11.111.111/0001</td>
+                <td>(11)4002-8922</td>
+                <td>(22)4002-8922</td>
+                <td>Rua calebe o dono, 910, Centro, SP</td>
+        </table>
+
 ##### 2.7.3.2. Cenário 02
 
 1. Garantir que a entidade não esteja cadastrada.
@@ -919,6 +936,23 @@
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi retornado um erro solicitando dados válidos.
 
+<h3>Valores</h3>
+        <table>
+            <tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>Calebe Escolas</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+        </table>
+
 ##### 2.7.3.3. Cenário 03
 
 1. Garantir que a entidade não esteja cadastrada.
@@ -928,6 +962,23 @@
     * Inserir os dados
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios .
+
+<h3>Valores</h3>
+        <table>
+            <tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+        </table>
 
 <br>
 
