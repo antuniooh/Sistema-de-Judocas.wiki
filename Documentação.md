@@ -2,7 +2,8 @@
 
 ## Diagramas de caso de uso
 
-![Diagramas Caso de Uso drawio (1)](https://user-images.githubusercontent.com/51217271/202922482-ea4b6a50-1cb8-4424-abde-d527e445c265.png)
+![Diagramas Caso de Uso drawio (2)](https://user-images.githubusercontent.com/51217271/203888158-4b116b03-7cbf-4758-8d19-b12487be3226.png)
+
 
 ## Diagrama de Classes
 
