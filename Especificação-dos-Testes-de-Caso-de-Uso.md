@@ -76,6 +76,31 @@
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi confirmado a filiação do Aluno e se foi fornecido o número de filiado.
 
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>Antonio</td>
+        <td>111</td>
+        <td>111.111.111-11</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</table>
 ##### 2.1.3.2. Cenário 02
 
 1. Garantir que o aluno não esteja cadastrado.
@@ -86,6 +111,33 @@
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi retornado um erro solicitando dados válidos.
 
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+    </tr>
+</table>
+
+
 ##### 2.1.3.3. Cenário 03
 
 1. Garantir que o aluno não esteja cadastrado.
@@ -95,6 +147,33 @@
     * Inserir os dados
     * Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
+
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</table>
+
 
 <br>
 
