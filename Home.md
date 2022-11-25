@@ -16,7 +16,9 @@ A wiki do projeto do Sistema Judocas está dividida nas seguintes seções:
 
 * [Especificação dos Casos de Uso](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
 
-* [Especificação dos Testes de Sistema](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Testes-de-Sistema) 
+* [Especificação dos Testes de Caso de Uso](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Testes-de-Sistema) 
+
+* [Testes de Sistema](https://github.com/antuniooh/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-dos-Testes-de-Sistema) 
 
 
 
