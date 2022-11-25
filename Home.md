@@ -5,6 +5,7 @@ Projeto semestral da matéria de Simulação e Teste de Software, ministrada no 
 # Integrantes
 
 Antonio Muniz | 22.119.001 - 0
+João Vitor Dias | 22.119.006 - 9
  
 
 # Sumário
