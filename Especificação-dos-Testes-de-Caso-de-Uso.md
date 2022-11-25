@@ -1,6 +1,6 @@
 ## 1. Especificação dos Testes de Caso de Uso
 
-<p align="justify">Esta página irá especificar todos os testes de caso de uso que serão realizados no sistema.</p>
+<p align="justify"> Esta página irá especificar todos os testes de caso de uso que serão realizados no sistema. </p>
 
 ## 2. Testes de Casos de Uso
 
@@ -431,7 +431,173 @@
 
 #### 2.4.1. Tabela de Cenários
 
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
 #### 2.4.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados do Professor</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.4.3. Roteiro de Teste
+
+##### 2.4.3.1. Cenário 01
+
+1. Garantir que o professor não esteja cadastrado.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi confirmado a filiação do professor e se foi fornecido o número de filiado.
+
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>Antonio</td>
+        <td>111</td>
+        <td>111.111.111-11</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</table>
+
+##### 2.4.3.2. Cenário 02
+
+1. Garantir que o professor não esteja cadastrado.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor inválidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando dados válidos.
+
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+    </tr>
+</table>
+
+
+##### 2.4.3.3. Cenário 03
+
+1. Garantir que o professor não esteja cadastrado.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados obrigatórios do professor incompletos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
+
+<h3>Valores</h3>
+<table>
+    <tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</table>
+
 
 <br>
 
