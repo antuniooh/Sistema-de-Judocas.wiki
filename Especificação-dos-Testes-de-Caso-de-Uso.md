@@ -58,7 +58,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
-    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
     <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
@@ -69,7 +69,7 @@
 ##### 2.1.3.1. Cenário 01
 
 1. Garantir que o aluno não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -79,7 +79,7 @@
 ##### 2.1.3.2. Cenário 02
 
 1. Garantir que o aluno não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno inválidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -89,7 +89,7 @@
 ##### 2.1.3.3. Cenário 03
 
 1. Garantir que o aluno não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados obrigatórios do aluno incompletos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -171,7 +171,7 @@
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo aluno em uma lista.<br>Atualizado. <br></td>
-    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
     <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
@@ -183,7 +183,7 @@
 
 1. Garantir que o aluno esteja cadastrado.
 
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 
 3. Executar o teste com dados do aluno válidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
@@ -199,7 +199,7 @@
 
 1. Garantir que o aluno esteja cadastrado.
 
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 
 3. Executar o teste com dados do aluno válidos e N° de registro não informado:
     * Verificar se o campo de N° de registro está vazio
@@ -216,7 +216,7 @@
 
 1. Garantir que o aluno esteja cadastrado.
 
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 
 3. a) Executar o teste com dados do aluno inválidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
@@ -241,7 +241,7 @@
 
 1. Garantir que o aluno esteja cadastrado.
 
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 
 3. a) Executar o teste com dados obrigatórios do aluno incompletos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
@@ -325,7 +325,7 @@
 ##### 2.3.3.1. Cenário 01
 
 1. Garantir que o aluno esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -335,7 +335,7 @@
 ##### 2.3.3.2. Cenário 02
 
 1. Garantir que o aluno não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno não cadastrado:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -429,7 +429,7 @@
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo professor em uma lista.<br>Atualizado. <br></td>
-    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
     <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
@@ -440,7 +440,7 @@
 ##### 2.5.3.1. Cenário 01
 
 1. Garantir que o professor esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do professor válidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -453,7 +453,7 @@
 ##### 2.5.3.2. Cenário 02
 
 1. Garantir que o professor esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do professor válidos e N° de registro não informado:
     * Verificar se o campo de N° de registro está vazio
     * Informar os dados conhecidos do professor
@@ -467,7 +467,7 @@
 ##### 2.5.3.3. Cenário 03
 
 1. Garantir que o professor esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. a) Executar o teste com dados do professor inválidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -488,7 +488,7 @@
 ##### 2.5.3.4. Cenário 04
 
 1. Garantir que o professor esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. a) Executar o teste com dados obrigatórios do professor incompletos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -569,7 +569,7 @@
 ##### 2.6.3.1. Cenário 01
 
 1. Garantir que o professor esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do professor válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -579,7 +579,7 @@
 ##### 2.6.3.2. Cenário 02
 
 1. Garantir que o professor não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do professor não cadastrado:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -646,7 +646,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
-    <td>Erro: dados inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: Dados inseridos são inválidos<br>O sistema solicita correção.</td>
     <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
@@ -657,7 +657,7 @@
 ##### 2.7.3.1. Cenário 01
 
 1. Garantir que a entidade não esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidade válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -667,7 +667,7 @@
 ##### 2.7.3.2. Cenário 02
 
 1. Garantir que a entidade não esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidade inválidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -677,7 +677,7 @@
 ##### 2.7.3.3. Cenário 03
 
 1. Garantir que a entidade não esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados obrigatórios da entidade incompletos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -749,7 +749,7 @@
     <td><b>Pós-condição</b></td>
     <td>Atualizada</td>
     <td>O secretário busca pela entidade em uma lista.<br>Atualizada. <br></td>
-    <td>Erro: dados inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: Dados inseridos são inválidos<br>O sistema solicita correção.</td>
     <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
@@ -760,7 +760,7 @@
 ##### 2.8.3.1. Cenário 01
 
 1. Garantir que a entidade esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidade válidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -773,7 +773,7 @@
 ##### 2.8.3.2. Cenário 02
 
 1. Garantir que a entidade esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidade válidos e N° de registro não informado:
     * Verificar se o campo de N° de registro está vazio
     * Informar os dados conhecidos da entidade 
@@ -787,7 +787,7 @@
 ##### 2.8.3.3. Cenário 03
 
 1. Garantir que a entidade esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. a) Executar o teste com dados do professor inválidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -808,7 +808,7 @@
 ##### 2.8.3.4. Cenário 04
 
 1. Garantir que a entidade esteja cadastrada.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. a) Executar o teste com dados obrigatórios da entidade incompletos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
@@ -899,7 +899,7 @@
 ##### 2.9.3.1. Cenário 01
 
 1. Garantir que a entidade esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidade válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados
@@ -909,7 +909,7 @@
 ##### 2.9.3.2. Cenário 02
 
 1. Garantir que a entidade não esteja cadastrado.
-2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+2. Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados da entidades não cadastrado:
     * Verificar se os campos estão vazios
     * Inserir os dados
